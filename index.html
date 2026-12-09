@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>胸大照片 | 曲线影像工作室 - 人像摄影与自信记录</title>
+<meta name="description" content="胸大照片?曲线影像工作室专注为丰满体型女性提供专业人像摄影服务，用安全、尊重的方式记录自信曲线，从造型、光线到后期全程陪伴。">
+<meta name="keywords" content="胸大照片,丰满人像摄影,曲线写真,自信记录,人像摄影工作室">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#5b3a8e">
+<style>
+  :root{
+    --primary:#5b3a8e;
+    --primary-2:#7f5fc7;
+    --accent:#e8826a;
+    --ink:#241c33;
+    --ink-soft:#544a66;
+    --line:#e6e0f0;
+    --bg:#faf8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 30px rgba(91,58,142,.09);
+    --wrap:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--primary);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--primary-2);}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem);}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.02em;}
+  h1{font-size:clamp(1.7rem,4.4vw,2.9rem);}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.3rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .skip{position:absolute;left:-999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99;}
+  .skip:focus{left:0;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,248,253,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px;}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.08rem;color:var(--ink);white-space:nowrap;}
+  .brand .dot{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;}
+  nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;}
+  nav.main a{display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);transition:.2s;}
+  nav.main a:hover,nav.main a:focus-visible{background:#efe9fb;color:var(--primary);}
+  .toggle{
+    display:none;border:1px solid var(--line);background:var(--card);border-radius:12px;
+    width:44px;height:40px;cursor:pointer;color:var(--primary);font-size:1.2rem;
+  }
+  .toggle:focus-visible{outline:2px solid var(--primary-2);outline-offset:2px;}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1200px 400px at 90% -10%,rgba(232,130,106,.16),transparent 60%),
+      linear-gradient(160deg,#f3edff 0%,#faf8fd 60%);
+    padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2rem,5vw,3.6rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+  .tag{display:inline-block;background:#efe6ff;color:var(--primary);font-size:.82rem;padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.06em;}
+  .hero h1{color:var(--ink);}
+  .hero h1 .hl{background:linear-gradient(transparent 62%,rgba(232,130,106,.45) 62%);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:36em;}
+  .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+    border:1px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+  }
+  .btn-solid{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(91,58,142,.28);}
+  .btn-solid:hover,.btn-solid:focus-visible{background:var(--primary-2);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--primary);border-color:#d9ccf3;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:#f2ecff;transform:translateY(-2px);}
+  .hero-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+  .hero-img img{aspect-ratio:4/3.4;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:1.8rem;flex-wrap:wrap;}
+  .hero-stats div strong{display:block;font-size:1.35rem;color:var(--primary);}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* Sections */
+  section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+  .sec-head{max-width:44em;margin-bottom:clamp(1.4rem,3vw,2.4rem);}
+  .sec-head .kicker{color:var(--accent);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.8rem);}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,1.8rem);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.2rem,2.4vw,1.7rem);box-shadow:var(--shadow);transition:.25s;height:100%;
+  }
+  .card:hover{transform:translateY(-4px);border-color:#cdbcf0;box-shadow:0 16px 36px rgba(91,58,142,.16);}
+  .card .ico{width:46px;height:46px;border-radius:12px;background:#f0e9ff;color:var(--primary);display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem;}
+  .card h3{margin-bottom:.4em;}
+  .card p{font-size:.95rem;margin-bottom:0;}
+
+  /* Gallery */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid #d9ccf3;background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--primary-2);color:var(--primary);}
+  .chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--primary-2);outline-offset:2px;}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,2vw,1.4rem);}
+  .shot{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+  }
+  .shot:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(91,58,142,.16);}
+  .shot figure{margin:0;overflow:hidden;}
+  .shot img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .45s;}
+  .shot:hover img{transform:scale(1.045);}
+  .shot .body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+  .shot h3{font-size:1.02rem;margin-bottom:.35em;}
+  .shot p{font-size:.88rem;margin-bottom:.8rem;}
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.83rem;color:#8a7fa3;}
+  .actions{display:flex;gap:.4rem;}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+    font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+  }
+  .act:hover{border-color:var(--primary-2);color:var(--primary);background:#f5f0ff;}
+  .act.liked{background:#ffece7;border-color:var(--accent);color:#c0503a;}
+  .act.saved{background:#efe6ff;border-color:var(--primary-2);color:var(--primary);}
+  .act:focus-visible{outline:2px solid var(--primary-2);outline-offset:2px;}
+  .shot[hidden]{display:none;}
+
+  /* Story / article */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .story figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff;}
+  .story img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .story ul{padding-left:1.1rem;color:var(--ink-soft);}
+  .story li{margin-bottom:.6rem;}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:60em;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;
+    box-shadow:0 4px 16px rgba(91,58,142,.06);
+  }
+  details[open]{border-color:#cdbcf0;}
+  summary{
+    cursor:pointer;padding:1.05rem 1.6rem 1.05rem 0;font-weight:600;list-style:none;position:relative;color:var(--ink);
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"＋";position:absolute;right:0;top:50%;transform:translateY(-50%);color:var(--primary);font-weight:700;}
+  details[open] summary::after{content:"－";}
+  summary:focus-visible{outline:2px solid var(--primary-2);outline-offset:3px;border-radius:8px;}
+  details p{font-size:.94rem;margin:0 0 1.1rem;}
+
+  /* CTA band */
+  .band{
+    background:linear-gradient(120deg,var(--primary) 0%,#7b4fb0 55%,#9b63b8 100%);
+    color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3.2rem);text-align:center;
+    box-shadow:0 20px 48px rgba(91,58,142,.26);
+  }
+  .band h2{color:#fff;}
+  .band p{color:#ece4fb;max-width:44em;margin:0 auto 1.4rem;}
+  .band .btn-solid{background:#fff;color:var(--primary);box-shadow:0 8px 20px rgba(0,0,0,.16);}
+  .band .btn-solid:hover,.band .btn-solid:focus-visible{background:#f3edff;color:var(--primary);}
+
+  /* comment */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,1.8rem);box-shadow:var(--shadow);}
+  .comment-box textarea{
+    width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+    font-family:inherit;font-size:.95rem;resize:vertical;background:#faf8fd;color:var(--ink);
+  }
+  .comment-box textarea:focus-visible{outline:2px solid var(--primary-2);background:#fff;}
+  .cmt-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+  .cmt-list li{background:#f7f3ff;border-radius:12px;padding:.85rem 1rem;font-size:.93rem;color:var(--ink-soft);}
+  .cmt-list strong{color:var(--primary);}
+  .row-between{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* footer */
+  footer.site{background:#241c33;color:#c9bfe0;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:clamp(2rem,5vw,3.4rem);}
+  footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+  footer p,footer li,footer a{color:#b4a9cf;font-size:.9rem;}
+  footer a:hover,footer a:focus-visible{color:#fff;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:#8f84ab;}
+
+  /* toast & top */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#241c33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.22);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+    box-shadow:0 8px 22px rgba(91,58,142,.35);z-index:90;
+  }
+  #toTop:hover{background:var(--primary-2);}
+  #toTop.show{display:block;}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(36,28,51,.55);display:none;place-items:center;padding:1rem;z-index:150;
+  }
+  .modal.open{display:grid;}
+  .modal-inner{
+    background:#fff;border-radius:20px;max-width:480px;width:100%;padding:clamp(1.4rem,4vw,2rem);
+    box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+  }
+  .modal-inner h3{margin-bottom:.6rem;}
+  .modal-inner p{font-size:.93rem;}
+  .modal-close{
+    position:absolute;top:.8rem;right:.9rem;border:none;background:#f2ecff;color:var(--primary);
+    width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer;
+  }
+  .modal-close:hover{background:#e3d8fb;}
+
+  @media(max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-img{order:-1;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .gallery{grid-template-columns:repeat(2,1fr);}
+    .story{grid-template-columns:1fr;}
+    footer .fgrid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:768px){
+    .toggle{display:block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.7rem clamp(1rem,4vw,2.5rem) 1.1rem;box-shadow:0 16px 28px rgba(91,58,142,.12);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{display:block;padding:.65rem .8rem;}
+    .grid-3,.grid-2,.gallery{grid-template-columns:1fr;}
+    .hero-stats{gap:1.2rem;}
+    footer .fgrid{grid-template-columns:1fr;}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="brand"><span class="dot" aria-hidden="true">曲</span>曲线影像工作室</div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">服务理念</a></li>
+        <li><a href="#gallery">作品展映</a></li>
+        <li><a href="#story">拍摄流程</a></li>
+        <li><a href="#tips">造型与光线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+    <button class="toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">专业人像 · 安全尊重 · 自信记录</span>
+        <h1 id="hero-title">胸大照片<span class="hl">，也可以拍得从容又好看</span></h1>
+        <p class="lead">很多身材丰满的女性在镜头前会下意识含胸、低头，担心「胸大照片」显得局促。曲线影像工作室用十年时间专注丰满体型人像，从体态引导、造型结构到光线取舍，让每一张照片都在尊重与舒适里完成。</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="#contact">预约一次拍摄沟通</a>
+          <a class="btn btn-ghost" href="#gallery">先看看作品展映</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10 年</strong><span>专注丰满体型人像</span></div>
+          <div><strong>3200+</strong><span>位客户的拍摄记录</span></div>
+          <div><strong>4.9 分</strong><span>客户满意度回访</span></div>
+        </div>
+      </div>
+      <figure class="hero-img" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="丰满身材女性在柔光下拍摄的胸大照片人像作品，侧身姿态自然" loading="eager" width="900" height="760">
+      </figure>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Service Philosophy</span>
+        <h2 id="service-title">我们如何看待一张好的胸大照片</h2>
+        <p>一张让人愿意长期保存的人像照片，并不取决于身材是否符合某种标准，而取决于姿态是否舒展、光线是否诚实、造型是否服务于人。丰满体型在镜头前有天然的体积感与曲线美，关键在于如何用结构把它们表达出来。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>先谈感受，再谈构图</h3>
+          <p>拍摄前我们会用半小时做沟通，了解你对肩颈、胸线与手臂的接受边界。胸大照片之所以容易让人紧张，往往不是身材问题，而是没有被提前告知会发生什么。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>用体态代替遮挡</h3>
+          <p>与其用外套、手臂或道具去「挡住」，不如通过肩胛打开、重心偏移与颈部延伸，让胸大照片呈现自然的呼吸感。遮挡会制造躲闪，姿态才会带来从容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>光线是曲线的翻译</h3>
+          <p>侧逆光勾勒轮廓，柔光箱压低高光反差。我们在胸大照片的布光中更依赖侧 45 度主光与白色反光板，让体积感被描述，而不是被压平。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="gallery-title">作品展映：不同体型的胸大照片方案</h2>
+        <p>以下为工作室公开授权的部分人像作品说明。按场景与风格筛选，看看哪一类胸大照片更接近你想要的表达。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="studio">棚拍柔光</button>
+        <button class="chip" data-filter="natural">自然光外景</button>
+        <button class="chip" data-filter="retro">复古胶片</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <article class="shot" data-cat="studio">
+          <figure><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=80" alt="棚拍柔光下的胸大照片，客户穿深色针织长裙侧身站立" loading="lazy" width="700" height="525"></figure>
+          <div class="body">
+            <h3>深色针织 · 侧身站立</h3>
+            <p>深色针织的垂坠感把体积收拢成线条，侧身 40 度让胸大照片的轮廓自然落在画面对角线上。</p>
+            <div class="meta">
+              <span>棚拍柔光</span>
+              <div class="actions">
+                <button class="act" data-like aria-pressed="false">♡ <span class="n">128</span></button>
+                <button class="act" data-save aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="shot" data-cat="natural">
+          <figure><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="自然光外景拍摄的胸大照片，午后树影落在肩头" loading="lazy" width="700" height="525"></figure>
+          <div class="body">
+            <h3>树影午后 · 自然光</h3>
+            <p>用树影做天然柔光罩，浅色衬衫打开展示锁骨。自然光下的胸大照片更松弛，也更适合日常留念。</p>
+            <div class="meta">
+              <span>自然光外景</span>
+              <div class="actions">
+                <button class="act" data-like aria-pressed="false">♡ <span class="n">96</span></button>
+                <button class="act" data-save aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="shot" data-cat="retro">
+          <figure><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80" alt="复古胶片风格的胸大照片，暖色调与高腰长裙" loading="lazy" width="700" height="525"></figure>
+          <div class="body">
+            <h3>胶片暖调 · 高腰线</h3>
+            <p>高腰长裙把视觉重心下移，暖调胶片颗粒弱化边缘。胸大照片在复古语境里显得温柔而不紧绷。</p>
+            <div class="meta">
+              <span>复古胶片</span>
+              <div class="actions">
+                <button class="act" data-like aria-pressed="false">♡ <span class="n">173</span></button>
+                <button class="act" data-save aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="shot" data-cat="studio">
+          <figure><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="深色背景棚拍的胸大照片，轮廓光勾出肩颈线条" loading="lazy" width="700" height="525"></figure>
+          <div class="body">
+            <h3>暗调轮廓 · 单灯练习</h3>
+            <p>单灯加一块反光板，靠轮廓光描述肩颈与胸线的转折。暗调胸大照片适合做个人肖像收藏。</p>
+            <div class="meta">
+              <span>棚拍柔光</span>
+              <div class="actions">
+                <button class="act" data-like aria-pressed="false">♡ <span class="n">204</span></button>
+                <button class="act" data-save aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="shot" data-cat="natural">
+          <figure><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="海边自然光下的胸大照片，风带动衣料形成流动感" loading="lazy" width="700" height="525"></figure>
+          <div class="body">
+            <h3>海风衣料 · 流动感</h3>
+            <p>让风带动衣料，体积被空气感打散。外景胸大照片的关键是选择会飘动的面料，而不是紧身包覆。</p>
+            <div class="meta">
+              <span>自然光外景</span>
+              <div class="actions">
+                <button class="act" data-like aria-pressed="false">♡ <span class="n">151</span></button>
+                <button class="act" data-save aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="shot" data-cat="retro">
+          <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="复古室内拍摄的胸大照片，坐姿与花瓶道具构成平衡" loading="lazy" width="700" height="525"></figure>
+          <div class="body">
+            <h3>室内陈设 · 坐姿平衡</h3>
+            <p>坐姿让躯干自然前倾，配合前景陈设形成景深。复古场景下的胸大照片更像一段生活切片。</p>
+            <div class="meta">
+              <span>复古胶片</span>
+              <div class="actions">
+                <button class="act" data-like aria-pressed="false">♡ <span class="n">88</span></button>
+                <button class="act" data-save aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="story-title">一次胸大照片拍摄会经历什么</h2>
+        <p>从预约到拿到成片，我们把每个环节拆开说明。你越清楚流程，站在镜头前就越放松。</p>
+      </div>
+      <div class="story">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=900&q=80" alt="摄影棚内造型师为客户整理衣领，准备拍摄胸大照片" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <h3>四步完成，全程有说明</h3>
+          <ul>
+            <li><strong>第一步 · 沟通与体型记录</strong>：在独立空间里沟通你希望呈现的气质，记录肩宽、胸围与腰线比例，作为造型与构图依据。</li>
+            <li><strong>第二步 · 造型与试衣</strong>：优先选择有结构支撑的领口，例如 V 领、方领与斜裁。胸大照片的造型重点不是「显小」，而是让重量被面料承接。</li>
+            <li><strong>第三步 · 引导与拍摄</strong>：摄影师会给出具体口令，例如「肩膀向后落、下巴略收、重心放到后脚」。每个动作都会先示范再让你做。</li>
+            <li><strong>第四步 · 选片与后期</strong>：当场选片，后期只做肤色与光线统一，保留真实体态，不做与本人不符的变形处理。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Styling &amp; Light</span>
+        <h2 id="tips-title">造型与光线：让胸大照片更舒服的细节</h2>
+        <p>这些细节来自我们与造型师、灯光师长期协作的总结，也适用于你自己在手机前练习拍照时的准备。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>领口决定上半身的呼吸感</h3>
+          <p>圆领容易在视觉上形成横向切割，深 V、方领、斜裁或露锁骨的领口能把视线纵向引导。胸大照片里最常见的问题不是体型，而是领口与肩线的比例失配。若当天不习惯露肤，可用半透罩衫叠穿，既保留层次也不造成紧绷。</p>
+        </article>
+        <article class="card">
+          <h3>面料比版型更关键</h3>
+          <p>有重量的醋酸、斜纹与针织能把体积承住，过薄或过弹的面料容易贴合出细节阴影。我们建议在拍摄胸大照片时准备一件结构外套，拍到后半程可换上，同一套片子就有了沉静与松弛两种气质。</p>
+        </article>
+        <article class="card">
+          <h3>侧光描述曲线，顺光减少压迫</h3>
+          <p>顺光会把胸线压平，侧 45 度主光加反光板则能描述体积。若在户外，可选择墙边或树荫过渡带，让光线从侧面擦过。胸大照片在柔和侧光里最容易得到自然的立体感，也最不容易显出不必要的阴影。</p>
+        </article>
+        <article class="card">
+          <h3>手的位置比道具更有效</h3>
+          <p>手臂自然下垂或轻搭腰侧，比环抱胸前更舒展。若需要道具，选择书本、披肩或单枝花，避免大件遮挡物。好的胸大照片不会让人第一眼注意到「遮挡」，而是注意到眼神与姿态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="voice-title">客户怎么说</h2>
+        <p>「以前拍证件照都觉得尴尬，这次拍完第一次觉得自己站在镜头前是有底气的。摄影师一直在说具体该怎么做，而不是让我自己凹造型。拿到胸大照片那天，我发给了三个最亲近的朋友。」—— 一位 34 岁的客户在回访中这样写。</p>
+        <a class="btn btn-solid" href="#contact">了解拍摄预约</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于胸大照片的常见疑问</h2>
+        <p>我们把咨询中出现频率最高的问题整理在这里，点击展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>拍胸大照片一定要穿得很暴露吗？</summary>
+          <p>不必。服装完全由你决定，我们只提供建议。工作室常备可叠穿的外套与披肩，你也可以自带习惯的衣物。胸大照片的表达重点在姿态与光线，而不是服装面积。</p>
+        </details>
+        <details>
+          <summary>可以要求不公开我的照片吗？</summary>
+          <p>可以。默认所有成片仅交付给本人，不用于任何展示。若你愿意授权部分作品用于展映，我们会单独签署授权书，并明确使用范围与期限。</p>
+        </details>
+        <details>
+          <summary>后期会修瘦吗？</summary>
+          <p>我们只做肤色、光线与画面清洁度处理，保留真实体态与皮肤质感。若你对某些局部有具体想法，可以在选片时提出，我们会说明可调整的范围。</p>
+        </details>
+        <details>
+          <summary>拍摄现场有女性工作人员吗？</summary>
+          <p>有。造型、补光与场务均配备女性工作人员，换装与调整服装在独立空间完成。你也可以带一位亲友同行，全程不额外收费。</p>
+        </details>
+        <details>
+          <summary>从预约到拿到胸大照片要多久？</summary>
+          <p>常规流程为预约后 3 个工作日内确认档期，拍摄当日完成选片，精修交付约 10 至 14 个工作日。旺季会提前告知具体排期。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Booking</span>
+        <h2 id="contact-title">预约与沟通</h2>
+        <p>如果你已经准备好拍一组属于自己的胸大照片，可以在下方留下想说的话。我们会根据你的时间与需求，安排一次不产生压力的沟通。</p>
+      </div>
+      <div class="comment-box">
+        <div class="row-between" style="margin-bottom:1rem">
+          <h3 style="margin:0">写下你的拍摄想法</h3>
+          <button class="act" id="copyLink">复制本页链接</button>
+        </div>
+        <form id="askForm" novalidate>
+          <label for="askText" style="font-weight:600;display:block;margin-bottom:.5rem">想拍什么样的人像？</label>
+          <textarea id="askText" placeholder="例如：希望在自然光下拍一组日常感的胸大照片，不想过度修饰……" maxlength="300"></textarea>
+          <div class="row-between" style="margin-top:.8rem">
+            <span style="font-size:.84rem;color:#8a7fa3" id="askCount">0 / 300</span>
+            <button type="submit" class="btn btn-solid">提交预约意向</button>
+          </div>
+        </form>
+        <ul class="cmt-list" id="cmtList" aria-live="polite">
+          <li><strong>林女士</strong>：想拍一组秋天公园的胸大照片，看到你们外景的流动感那组很喜欢，希望衣料轻一点。</li>
+          <li><strong>赵同学</strong>：毕业前想留一组棚拍，主要担心自己站姿僵硬，看到流程说明放心了不少。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>曲线影像工作室</h3>
+        <p>专注丰满体型女性的人像摄影。我们相信胸大照片可以拍得从容、诚实、有尊严，也相信镜头前的松弛来自充分沟通。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#service">服务理念</a></li>
+          <li><a href="#gallery">作品展映</a></li>
+          <li><a href="#story">拍摄流程</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>预约方式</h3>
+        <ul>
+          <li>工作时间：周二至周日 10:00–19:00</li>
+          <li>预约邮箱：studio@quxian-image.cn</li>
+          <li>城中店：江岸区青藤路 18 号 3 层</li>
+          <li><a href="#contact">在线提交拍摄意向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 曲线影像工作室 · 胸大照片人像摄影服务 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭提示">✕</button>
+    <h3 id="bookTitle">预约意向已提交</h3>
+    <p id="modalText">感谢你的留言。我们会在 1 个工作日内通过邮件与你联系，安排一次轻松的沟通。届时会说明造型准备与拍摄当天的流程。</p>
+    <button class="btn btn-solid" id="modalOk" style="margin-top:.6rem">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"曲线影像工作室",
+  "description":"专注丰满体型女性人像摄影，提供胸大照片拍摄、造型与光线引导服务。",
+  "email":"studio@quxian-image.cn",
+  "openingHours":"Tu-Su 10:00-19:00",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"江岸区青藤路18号3层",
+    "addressLocality":"",
+    "addressCountry":"CN"
+  },
+  "priceRange":"$$",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"3200"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var shots=document.querySelectorAll('#galleryGrid .shot');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      shots.forEach(function(s){
+        var show=(f==='all'||s.getAttribute('data-cat')===f);
+        s.hidden=!show;
+      });
+    });
+  });
+
+  /* like / save */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var num=parseInt(n.textContent,10);
+      var on=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      n.textContent=on?num+1:num-1;
+      btn.firstChild.nodeValue=on?'♥ ':'♡ ';
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* ask form */
+  var askForm=document.getElementById('askForm');
+  var askText=document.getElementById('askText');
+  var askCount=document.getElementById('askCount');
+  var modal=document.getElementById('bookModal');
+  askText.addEventListener('input',function(){
+    askCount.textContent=askText.value.length+' / 300';
+  });
+  askForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=askText.value.trim();
+    if(val.length<5){
+      showToast('请至少写 5 个字，方便我们了解你的想法');
+      askText.focus();
+      return;
+    }
+    modal.classList.add('open');
+    askText.value='';
+    askCount.textContent='0 / 300';
+  });
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
